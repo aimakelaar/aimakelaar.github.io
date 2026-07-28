@@ -1,0 +1,4 @@
+# GitHub Pages draait standaard Jekyll over de branch; die slaat mappen die
+# met een underscore beginnen over. Zonder deze include zou /_next/ (alle
+# JavaScript en CSS van de site) niet gepubliceerd worden.
+include: ["_next"]
