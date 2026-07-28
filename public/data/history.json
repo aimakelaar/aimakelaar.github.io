@@ -1,0 +1,246 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-07-28",
+   "total": 1763,
+   "statuses": {
+    "beschikbaar": 865,
+    "onder bod": 212,
+    "verkocht o.v.": 300,
+    "verkocht": 386
+   },
+   "perCity": {
+    "Heenvliet": {
+     "count": 6,
+     "medianPrice": 395000,
+     "medianM2": 3966
+    },
+    "Spijkenisse": {
+     "count": 160,
+     "medianPrice": 395000,
+     "medianM2": 3794
+    },
+    "Hellevoetsluis": {
+     "count": 176,
+     "medianPrice": 475000,
+     "medianM2": 4360
+    },
+    "Hoogvliet": {
+     "count": 69,
+     "medianPrice": 404500,
+     "medianM2": 3620
+    },
+    "Rozenburg": {
+     "count": 106,
+     "medianPrice": 315000,
+     "medianM2": 2692
+    },
+    "Zwartewaal": {
+     "count": 17,
+     "medianPrice": 547500,
+     "medianM2": 3889
+    },
+    "Vierpolders": {
+     "count": 8,
+     "medianPrice": 439500,
+     "medianM2": 3761
+    },
+    "Rotterdam": {
+     "count": 331,
+     "medianPrice": 460000,
+     "medianM2": 5000
+    },
+    "Oud-Beijerland": {
+     "count": 19,
+     "medianPrice": 649000,
+     "medianM2": 4724
+    },
+    "Brielle": {
+     "count": 66,
+     "medianPrice": 469000,
+     "medianM2": 4438
+    },
+    "Krimpen aan den IJssel": {
+     "count": 6,
+     "medianPrice": 550350,
+     "medianM2": 4955
+    },
+    "Goudswaard": {
+     "count": 3,
+     "medianPrice": 325000,
+     "medianM2": 3675
+    },
+    "Rockanje": {
+     "count": 51,
+     "medianPrice": 649000,
+     "medianM2": 5484
+    },
+    "Barendrecht": {
+     "count": 46,
+     "medianPrice": 519000,
+     "medianM2": 4464
+    },
+    "Schiedam": {
+     "count": 47,
+     "medianPrice": 299000,
+     "medianM2": 3674
+    },
+    "Oostvoorne": {
+     "count": 66,
+     "medianPrice": 765000,
+     "medianM2": 4081
+    },
+    "Vlaardingen": {
+     "count": 12,
+     "medianPrice": 304750,
+     "medianM2": 3521
+    },
+    "Waddinxveen": {
+     "count": 4,
+     "medianPrice": 500000,
+     "medianM2": null
+    },
+    "Simonshaven": {
+     "count": 8,
+     "medianPrice": 515000,
+     "medianM2": 5231
+    },
+    "Oudenhoorn": {
+     "count": 9,
+     "medianPrice": 489000,
+     "medianM2": 4362
+    },
+    "Geervliet": {
+     "count": 7,
+     "medianPrice": 429250,
+     "medianM2": 4116
+    },
+    "Zuidland": {
+     "count": 59,
+     "medianPrice": 472500,
+     "medianM2": 4318
+    },
+    "Rhoon": {
+     "count": 40,
+     "medianPrice": 542250,
+     "medianM2": 4542
+    },
+    "Poortugaal": {
+     "count": 19,
+     "medianPrice": 629250,
+     "medianM2": 4600
+    },
+    "Capelle aan den IJssel": {
+     "count": 55,
+     "medianPrice": 435000,
+     "medianM2": 4332
+    },
+    "Hekelingen": {
+     "count": 4,
+     "medianPrice": 650000,
+     "medianM2": 4311
+    },
+    "Papendrecht": {
+     "count": 10,
+     "medianPrice": 445000,
+     "medianM2": 4660
+    },
+    "Zoetermeer": {
+     "count": 3,
+     "medianPrice": 445000,
+     "medianM2": 3341
+    },
+    "Zwijndrecht": {
+     "count": 5,
+     "medianPrice": 450000,
+     "medianM2": 3692
+    },
+    "Gouda": {
+     "count": 58,
+     "medianPrice": 425000,
+     "medianM2": 3598
+    },
+    "Berkel en Rodenrijs": {
+     "count": 9,
+     "medianPrice": 539000,
+     "medianM2": 5378
+    },
+    "Dordrecht": {
+     "count": 74,
+     "medianPrice": 435000,
+     "medianM2": 4452
+    },
+    "Heerjansdam": {
+     "count": 6,
+     "medianPrice": 469000,
+     "medianM2": 2921
+    },
+    "Nieuwerkerk aan den IJssel": {
+     "count": 28,
+     "medianPrice": 478750,
+     "medianM2": 4167
+    },
+    "Bleiswijk": {
+     "count": 4,
+     "medianPrice": 775000,
+     "medianM2": 4116
+    },
+    "Numansdorp": {
+     "count": 5,
+     "medianPrice": 850000,
+     "medianM2": 6422
+    },
+    "Puttershoek": {
+     "count": 3,
+     "medianPrice": 425000,
+     "medianM2": 4441
+    },
+    "Ridderkerk": {
+     "count": 5,
+     "medianPrice": 400000,
+     "medianM2": 3750
+    },
+    "Heinenoord": {
+     "count": 3,
+     "medianPrice": 475000,
+     "medianM2": 3353
+    },
+    "Den Haag": {
+     "count": 15,
+     "medianPrice": 450000,
+     "medianM2": 3532
+    },
+    "Maassluis": {
+     "count": 9,
+     "medianPrice": 525000,
+     "medianM2": 4237
+    },
+    "Pernis": {
+     "count": 5,
+     "medianPrice": 450000,
+     "medianM2": 4040
+    },
+    "Tinte": {
+     "count": 5,
+     "medianPrice": 797500,
+     "medianM2": 5449
+    },
+    "Gouderak": {
+     "count": 4,
+     "medianPrice": 534000,
+     "medianM2": null
+    },
+    "Moordrecht": {
+     "count": 50,
+     "medianPrice": 497500,
+     "medianM2": null
+    },
+    "Reeuwijk": {
+     "count": 9,
+     "medianPrice": 550000,
+     "medianM2": null
+    }
+   }
+  }
+ ]
+}

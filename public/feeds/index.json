@@ -1,0 +1,147 @@
+[
+ {
+  "city": "Rotterdam",
+  "slug": "rotterdam",
+  "count": 237
+ },
+ {
+  "city": "Hellevoetsluis",
+  "slug": "hellevoetsluis",
+  "count": 133
+ },
+ {
+  "city": "Spijkenisse",
+  "slug": "spijkenisse",
+  "count": 81
+ },
+ {
+  "city": "Rozenburg",
+  "slug": "rozenburg",
+  "count": 59
+ },
+ {
+  "city": "Zuidland",
+  "slug": "zuidland",
+  "count": 52
+ },
+ {
+  "city": "Hoogvliet",
+  "slug": "hoogvliet",
+  "count": 45
+ },
+ {
+  "city": "Dordrecht",
+  "slug": "dordrecht",
+  "count": 42
+ },
+ {
+  "city": "Oostvoorne",
+  "slug": "oostvoorne",
+  "count": 40
+ },
+ {
+  "city": "Brielle",
+  "slug": "brielle",
+  "count": 34
+ },
+ {
+  "city": "Rockanje",
+  "slug": "rockanje",
+  "count": 33
+ },
+ {
+  "city": "Barendrecht",
+  "slug": "barendrecht",
+  "count": 30
+ },
+ {
+  "city": "Schiedam",
+  "slug": "schiedam",
+  "count": 30
+ },
+ {
+  "city": "Capelle aan den IJssel",
+  "slug": "capelle-aan-den-ijssel",
+  "count": 29
+ },
+ {
+  "city": "Rhoon",
+  "slug": "rhoon",
+  "count": 23
+ },
+ {
+  "city": "Zwartewaal",
+  "slug": "zwartewaal",
+  "count": 13
+ },
+ {
+  "city": "Oud-Beijerland",
+  "slug": "oud-beijerland",
+  "count": 13
+ },
+ {
+  "city": "Nieuwerkerk aan den IJssel",
+  "slug": "nieuwerkerk-aan-den-ijssel",
+  "count": 13
+ },
+ {
+  "city": "Vlaardingen",
+  "slug": "vlaardingen",
+  "count": 10
+ },
+ {
+  "city": "Poortugaal",
+  "slug": "poortugaal",
+  "count": 9
+ },
+ {
+  "city": "Gouda",
+  "slug": "gouda",
+  "count": 9
+ },
+ {
+  "city": "Moordrecht",
+  "slug": "moordrecht",
+  "count": 9
+ },
+ {
+  "city": "Papendrecht",
+  "slug": "papendrecht",
+  "count": 7
+ },
+ {
+  "city": "Geervliet",
+  "slug": "geervliet",
+  "count": 6
+ },
+ {
+  "city": "Berkel en Rodenrijs",
+  "slug": "berkel-en-rodenrijs",
+  "count": 6
+ },
+ {
+  "city": "Reeuwijk",
+  "slug": "reeuwijk",
+  "count": 6
+ },
+ {
+  "city": "Vierpolders",
+  "slug": "vierpolders",
+  "count": 5
+ },
+ {
+  "city": "Krimpen aan den IJssel",
+  "slug": "krimpen-aan-den-ijssel",
+  "count": 5
+ },
+ {
+  "city": "Oudenhoorn",
+  "slug": "oudenhoorn",
+  "count": 5
+ },
+ {
+  "city": "Den Haag",
+  "slug": "den-haag",
+  "count": 5
+ }
+]

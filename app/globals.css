@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Kleuren afgeleid van het logo: donker vertrouwensblauw + helder accentblauw. */
+@plugin "daisyui/theme" {
+  name: "aimakelaar";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #ffffff;
+  --color-base-200: #dfe8f1;
+  --color-base-300: #c6d4e2;
+  --color-base-content: #16294a;
+  --color-primary: #17aae0;
+  --color-primary-content: #ffffff;
+  --color-secondary: #0d8fd6;
+  --color-secondary-content: #ffffff;
+  --color-accent: #123a6b;
+  --color-accent-content: #ffffff;
+  --color-neutral: #64748b;
+  --color-neutral-content: #ffffff;
+  --color-info: #17aae0;
+  --color-info-content: #ffffff;
+  --color-success: #15803d;
+  --color-success-content: #ffffff;
+  --color-warning: #eab308;
+  --color-warning-content: #292004;
+  --color-error: #dc2626;
+  --color-error-content: #ffffff;
+}
+
+/* Nooit horizontaal scrollen: overlays (kaart-SVG, linialen) mogen niet
+   buiten het venster duwen. "clip" behoudt position:sticky, "hidden" niet. */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Leaflet-tegels: plus-lighter blend (tegen naadjes) breekt binnen onze
+   stacking-context en maakt de kaart onzichtbaar — terug naar normaal. */
+.leaflet-tile-container,
+.leaflet-tile {
+  mix-blend-mode: normal !important;
+}
+
+/* Tooltips licht en vriendelijk in plaats van donker. */
+.tooltip {
+  --tt-bg: #ffffff;
+}
+.tooltip:before {
+  color: #16294a;
+  border: 1px solid #d8e2ec;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.1);
+  font-size: 0.75rem;
+  max-width: 16rem;
+  white-space: normal;
+  text-align: left;
+}

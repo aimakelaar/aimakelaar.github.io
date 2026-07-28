@@ -1,0 +1,465 @@
+{
+ "Heenvliet": {
+  "lat": 51.8637,
+  "lon": 4.24452
+ },
+ "Hellevoetsluis": {
+  "lat": 51.83392,
+  "lon": 4.14367
+ },
+ "Spijkenisse": {
+  "lat": 51.84649,
+  "lon": 4.32877
+ },
+ "JAN THIEL - Curaçao": {
+  "lat": 12.08521,
+  "lon": -68.87656
+ },
+ "Hoogvliet Rotterdam": {
+  "lat": 51.86529,
+  "lon": 4.36411
+ },
+ "Rozenburg": {
+  "lat": 51.90564,
+  "lon": 4.24155
+ },
+ "Zwartewaal": {
+  "lat": 51.88135,
+  "lon": 4.2233
+ },
+ "Vierpolders": {
+  "lat": 51.87903,
+  "lon": 4.17917
+ },
+ "Kerkwijk": {
+  "lat": 51.77455,
+  "lon": 5.2188
+ },
+ "Rotterdam": {
+  "lat": 51.92444,
+  "lon": 4.47775
+ },
+ "Oud-beijerland": {
+  "lat": 51.82144,
+  "lon": 4.41647
+ },
+ "Brielle": {
+  "lat": 51.90166,
+  "lon": 4.16263
+ },
+ "Krimpen Aan Den Ijssel": {
+  "lat": 51.9167,
+  "lon": 4.60837
+ },
+ "Goudswaard": {
+  "lat": 51.79358,
+  "lon": 4.27931
+ },
+ "Rockanje": {
+  "lat": 51.87065,
+  "lon": 4.06991
+ },
+ "Barendrecht": {
+  "lat": 51.85194,
+  "lon": 4.52938
+ },
+ "Schiedam": {
+  "lat": 51.91718,
+  "lon": 4.40191
+ },
+ "Oostvoorne": {
+  "lat": 51.91427,
+  "lon": 4.10389
+ },
+ "Vlaardingen": {
+  "lat": 51.92279,
+  "lon": 4.32956
+ },
+ "Stellendam": {
+  "lat": 51.80503,
+  "lon": 4.02692
+ },
+ "Nieuw-beijerland": {
+  "lat": 51.81038,
+  "lon": 4.34176
+ },
+ "Waddinxveen": {
+  "lat": 52.04433,
+  "lon": 4.65585
+ },
+ "Simonshaven": {
+  "lat": 51.82192,
+  "lon": 4.28965
+ },
+ "Amsterdam": {
+  "lat": 52.37308,
+  "lon": 4.89245
+ },
+ "Oudenhoorn": {
+  "lat": 51.82777,
+  "lon": 4.19158
+ },
+ "Geervliet": {
+  "lat": 51.86028,
+  "lon": 4.25906
+ },
+ "Zuidland": {
+  "lat": 51.82208,
+  "lon": 4.25773
+ },
+ "Rozenburg Zh": {
+  "lat": 51.90564,
+  "lon": 4.24155
+ },
+ "Hoogvliet rotterdam": {
+  "lat": 51.86529,
+  "lon": 4.36411
+ },
+ "Rhoon": {
+  "lat": 51.85699,
+  "lon": 4.42368
+ },
+ "Poortugaal": {
+  "lat": 51.85775,
+  "lon": 4.39141
+ },
+ "Capelle aan den IJssel": {
+  "lat": 51.93126,
+  "lon": 4.58836
+ },
+ "Hekelingen": {
+  "lat": 51.8264,
+  "lon": 4.34388
+ },
+ "Abbenbroek": {
+  "lat": 51.84918,
+  "lon": 4.24359
+ },
+ "Dirksland": {
+  "lat": 51.74806,
+  "lon": 4.10147
+ },
+ "Papendrecht": {
+  "lat": 51.83467,
+  "lon": 4.70469
+ },
+ "Zoetermeer": {
+  "lat": 52.06229,
+  "lon": 4.48775
+ },
+ "Zwijndrecht": {
+  "lat": 51.81622,
+  "lon": 4.64052
+ },
+ "Gouda": {
+  "lat": 52.01149,
+  "lon": 4.71061
+ },
+ "Krimpen Aan De Lek": {
+  "lat": 51.89542,
+  "lon": 4.63755
+ },
+ "Capelle Aan Den Ijssel": {
+  "lat": 51.93126,
+  "lon": 4.58836
+ },
+ "Zevenbergen": {
+  "lat": 51.64504,
+  "lon": 4.60615
+ },
+ "Pijnacker": {
+  "lat": 52.02006,
+  "lon": 4.43419
+ },
+ "Berkel En Rodenrijs": {
+  "lat": 51.99144,
+  "lon": 4.47391
+ },
+ "Schoonhoven": {
+  "lat": 51.9464,
+  "lon": 4.85164
+ },
+ "verkopen of taxeren?": null,
+ "Bergschenhoek": {
+  "lat": 51.98934,
+  "lon": 4.50168
+ },
+ "Dordrecht": {
+  "lat": 51.81443,
+  "lon": 4.66924
+ },
+ "Heerjansdam": {
+  "lat": 51.83535,
+  "lon": 4.56168
+ },
+ "Nieuwerkerk Aan Den IJssel": {
+  "lat": 51.96753,
+  "lon": 4.61168
+ },
+ "Bleiswijk": {
+  "lat": 52.01096,
+  "lon": 4.53108
+ },
+ "Capelle Aan Den IJssel": {
+  "lat": 51.93126,
+  "lon": 4.58836
+ },
+ "Numansdorp": {
+  "lat": 51.72662,
+  "lon": 4.43744
+ },
+ "Puttershoek": {
+  "lat": 51.80519,
+  "lon": 4.56811
+ },
+ "Westmaas": {
+  "lat": 51.78779,
+  "lon": 4.47378
+ },
+ "Ridderkerk": {
+  "lat": 51.87099,
+  "lon": 4.59265
+ },
+ "Heinenoord": {
+  "lat": 51.82695,
+  "lon": 4.48007
+ },
+ "Klaaswaal": {
+  "lat": 51.76837,
+  "lon": 4.44445
+ },
+ "Alblasserdam": {
+  "lat": 51.8658,
+  "lon": 4.6654
+ },
+ "Fijnaart": {
+  "lat": 51.63528,
+  "lon": 4.46731
+ },
+ "'s-Gravenhage": {
+  "lat": 52.07998,
+  "lon": 4.31135
+ },
+ "Zevenhuizen": {
+  "lat": 53.12541,
+  "lon": 6.34937
+ },
+ "Hendrik-ido-ambacht": {
+  "lat": 51.84665,
+  "lon": 4.63428
+ },
+ "Mijnsheerenland": {
+  "lat": 51.79874,
+  "lon": 4.4875
+ },
+ "Maassluis": {
+  "lat": 51.92667,
+  "lon": 4.244
+ },
+ "Pernis Rotterdam": {
+  "lat": 51.88909,
+  "lon": 4.38772
+ },
+ "Krimpen Aan Den IJssel": {
+  "lat": 51.9167,
+  "lon": 4.60837
+ },
+ "Krimpen aan den ijssel": {
+  "lat": 51.9144,
+  "lon": 4.58879
+ },
+ "Capelle aan den ijssel": {
+  "lat": 51.93126,
+  "lon": 4.58836
+ },
+ "&#8216;s-gravenhage": {
+  "lat": 52.07998,
+  "lon": 4.31135
+ },
+ "Den Haag": {
+  "lat": 52.07998,
+  "lon": 4.31135
+ },
+ "Voorburg": {
+  "lat": 52.07032,
+  "lon": 4.35586
+ },
+ "Rijswijk (ZH)": {
+  "lat": 52.04463,
+  "lon": 4.31882
+ },
+ "Burgh-Haamstede": {
+  "lat": 51.70224,
+  "lon": 3.72206
+ },
+ "Tinte": {
+  "lat": 51.88679,
+  "lon": 4.13488
+ },
+ "Vrouwenpolder": {
+  "lat": 51.5766,
+  "lon": 3.61658
+ },
+ "Nans-Les-Pins, Frankrijk": null,
+ "Gouderak": {
+  "lat": 51.98508,
+  "lon": 4.67557
+ },
+ "Moordrecht": {
+  "lat": 51.98651,
+  "lon": 4.66983
+ },
+ "Reeuwijk": {
+  "lat": 52.04499,
+  "lon": 4.72248
+ },
+ "Nieuwerkerk aan den Ijssel": {
+  "lat": 51.96753,
+  "lon": 4.61168
+ },
+ "Capelle aan den Ijssel": {
+  "lat": 51.93126,
+  "lon": 4.58836
+ },
+ "Leiderdorp": {
+  "lat": 52.1618,
+  "lon": 4.53409
+ },
+ "Driebruggen": {
+  "lat": 52.04469,
+  "lon": 4.80269
+ },
+ "Nieuwerbrug aan den Rijn": {
+  "lat": 52.07743,
+  "lon": 4.8131
+ },
+ "Ouddorp": {
+  "lat": 51.80931,
+  "lon": 3.93592
+ },
+ "Nieuw-Lekkerland": {
+  "lat": 51.8863,
+  "lon": 4.67719
+ },
+ "'s-Gravenzande": {
+  "lat": 52.00283,
+  "lon": 4.16038
+ },
+ "Bodegraven": {
+  "lat": 52.08343,
+  "lon": 4.75109
+ },
+ "'s-Gravendeel": {
+  "lat": 51.78066,
+  "lon": 4.61987
+ },
+ "Oud-Beijerland": {
+  "lat": 51.82144,
+  "lon": 4.41647
+ },
+ "Nieuwerkerk Aan Den Ijssel": {
+  "lat": 51.96753,
+  "lon": 4.61168
+ },
+ "Bergen Op Zoom": {
+  "lat": 51.49448,
+  "lon": 4.28715
+ },
+ "Steenbergen": {
+  "lat": 51.60329,
+  "lon": 4.30925
+ },
+ "Sant Pere Pescador": null,
+ "Giessenburg": {
+  "lat": 51.85182,
+  "lon": 4.88758
+ },
+ "Melissant": {
+  "lat": 51.77012,
+  "lon": 4.06668
+ },
+ "Ellemeet": {
+  "lat": 51.7299,
+  "lon": 3.81603
+ },
+ "Nieuwe-Tonge": {
+  "lat": 51.71419,
+  "lon": 4.16482
+ },
+ "Stad Aan 't Haringvliet": {
+  "lat": 51.73973,
+  "lon": 4.24335
+ },
+ "Woerden": {
+  "lat": 52.08593,
+  "lon": 4.88329
+ },
+ "Maasdam": {
+  "lat": 51.79004,
+  "lon": 4.55918
+ },
+ "Naaldwijk": {
+  "lat": 51.993,
+  "lon": 4.20742
+ },
+ "Maasland": {
+  "lat": 51.93672,
+  "lon": 4.27403
+ },
+ "Zierikzee": {
+  "lat": 51.64977,
+  "lon": 3.92084
+ },
+ "Hoogvliet": {
+  "lat": 51.86529,
+  "lon": 4.36411
+ },
+ "Pernis": {
+  "lat": 51.88909,
+  "lon": 4.38772
+ },
+ "Jan Thiel (Curaçao)": {
+  "lat": 12.08521,
+  "lon": -68.87656
+ },
+ "Krimpen aan den IJssel": {
+  "lat": 51.9144,
+  "lon": 4.58879
+ },
+ "Nieuw-Beijerland": {
+  "lat": 51.81038,
+  "lon": 4.34176
+ },
+ "Krimpen aan de Lek": {
+  "lat": 51.89542,
+  "lon": 4.63755
+ },
+ "Berkel en Rodenrijs": {
+  "lat": 51.99144,
+  "lon": 4.47391
+ },
+ "Nieuwerkerk aan den IJssel": {
+  "lat": 51.96753,
+  "lon": 4.61168
+ },
+ "Hendrik-Ido-Ambacht": {
+  "lat": 51.84665,
+  "lon": 4.63428
+ },
+ "&#8216;s-Gravenhage": {
+  "lat": 52.07998,
+  "lon": 4.31135
+ },
+ "Rijswijk": {
+  "lat": 52.04463,
+  "lon": 4.31882
+ },
+ "Bergen op Zoom": {
+  "lat": 51.49448,
+  "lon": 4.28715
+ },
+ "Stad aan 't Haringvliet": {
+  "lat": 51.73973,
+  "lon": 4.24335
+ }
+}

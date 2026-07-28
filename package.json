@@ -1,0 +1,31 @@
+{
+  "name": "aimakelaar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-makelaar: doorlopend overzicht van het koopaanbod van makelaars in de regio Voorne-Putten",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "scrape": "node scripts/scrape.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "leaflet": "^1.9.4",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.35.3",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "daisyui": "^5.7.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.6.0"
+  }
+}

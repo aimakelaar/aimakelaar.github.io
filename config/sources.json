@@ -1,0 +1,401 @@
+{
+  "_uitleg": "Voeg hier een makelaar toe om hem mee te laten scrapen. Verplicht: key, name, website, listUrl, parser (topsite | css | generic). Bij parser 'css' ook itemSelector e.d. opgeven. Zet enabled op false om een bron tijdelijk uit te schakelen.",
+  "sources": [
+    {
+      "key": "mudde",
+      "name": "Mudde Makelaardij",
+      "website": "https://www.mudde-makelaardij.nl",
+      "listUrl": "https://www.mudde-makelaardij.nl/aanbod/koopwoningen",
+      "parser": "topsite",
+      "socials": {
+        "facebook": "https://www.facebook.com/MuddeMakelaardij",
+        "instagram": "https://www.instagram.com/muddemakelaardij/",
+        "tiktok": "https://www.tiktok.com/@muddemakelaardij",
+        "youtube": "https://www.youtube.com/user/muddemakelaardij"
+      }
+    },
+    {
+      "key": "xtra",
+      "name": "Xtra Makelaardij",
+      "website": "https://www.xtramakelaardij.nl",
+      "listUrl": "https://www.xtramakelaardij.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty",
+      "socials": {
+        "facebook": "https://www.facebook.com/xtramakelaardij",
+        "instagram": "https://www.instagram.com/xtramakelaardij_hellevoetsluis/",
+        "youtube": "https://www.youtube.com/xtramakelaardij"
+      }
+    },
+    {
+      "key": "huysvisie",
+      "name": "Huysvisie",
+      "website": "https://huysvisie.nl",
+      "listUrl": "https://huysvisie.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty",
+      "socials": {
+        "facebook": "https://www.facebook.com/huysvisie",
+        "instagram": "https://www.instagram.com/huysvisie/"
+      }
+    },
+    {
+      "key": "lobs",
+      "name": "Lobs Makelaardij",
+      "website": "https://lobs.nl",
+      "listUrl": "https://lobs.nl/aanbod/woningen",
+      "parser": "topsiteProperty",
+      "socials": {
+        "facebook": "https://www.facebook.com/LobsMakelaardij/",
+        "instagram": "https://www.instagram.com/lobsmakelaardij"
+      }
+    },
+    {
+      "key": "honkvast",
+      "name": "Honkvast Makelaardij",
+      "website": "https://www.honkvast.com",
+      "listUrl": "https://www.honkvast.com/woningaanbod/koop",
+      "parser": "housenet",
+      "socials": {
+        "facebook": "https://www.facebook.com/people/Honkvast-Makelaardij/100063639099894/",
+        "instagram": "https://www.instagram.com/honkvastmakelaardij"
+      }
+    },
+    {
+      "key": "kompas",
+      "name": "Kompas Makelaars",
+      "website": "https://www.kompasmakelaars.nl",
+      "listUrl": "https://www.kompasmakelaars.nl/aanbod/koopwoningen",
+      "parser": "css",
+      "itemSelector": "a.object",
+      "addressSelector": ".text h2",
+      "citySelector": ".text h3",
+      "priceSelector": ".text h4",
+      "imageSelector": "figure img",
+      "statusSelector": ".text span.label",
+      "socials": {
+        "facebook": "https://www.facebook.com/KompasNissewaard",
+        "instagram": "https://www.instagram.com/kompasmakelaars/"
+      }
+    },
+    {
+      "key": "365wonen",
+      "name": "365 Wonen",
+      "website": "https://www.365-wonen.nl",
+      "listUrl": "https://www.365-wonen.nl/woningaanbod/koop",
+      "parser": "housenet",
+      "socials": {
+        "facebook": "https://www.facebook.com/365wonen/",
+        "instagram": "https://www.instagram.com/365wonen/"
+      }
+    },
+    {
+      "key": "denrooijenenvanherk",
+      "name": "Den Rooijen & Van Herk",
+      "website": "https://www.denrooijenenvanherk.nl",
+      "listUrl": "https://www.denrooijenenvanherk.nl/wonen/aanbod/?status=beschikbaar",
+      "parser": "css",
+      "itemSelector": "a.card-house",
+      "addressSelector": ".short--info h4",
+      "citySelector": ".short--info p.lead",
+      "priceSelector": ".short--info p.subtitle",
+      "statusSelector": ".card-house__label",
+      "socials": {
+        "facebook": "https://www.facebook.com/denrooijenenvanherkmakelaars/",
+        "instagram": "https://www.instagram.com/denrooijenenvanherkmakelaars/"
+      }
+    },
+    {
+      "key": "devree",
+      "name": "De Vree Makelaardij",
+      "website": "https://www.devreemakelaardij.nl",
+      "listUrl": "https://www.devreemakelaardij.nl/aanbod/",
+      "parser": "css",
+      "itemSelector": "li.woning-kaart",
+      "addressSelector": "h3.woning-kaart-adres",
+      "citySelector": "p.woning-kaart-locatie",
+      "priceSelector": ".woning-kaart-prijs",
+      "statusSelector": ".status-label",
+      "socials": {
+        "facebook": "https://www.facebook.com/DeVreeMakelaardij",
+        "instagram": "https://www.instagram.com/devreemakelaardij/",
+        "tiktok": "https://www.tiktok.com/@de.vree.makelaardij",
+        "youtube": "https://www.youtube.com/@DevreemakelaardijNl"
+      }
+    },
+    {
+      "key": "ooms",
+      "name": "Ooms Makelaars",
+      "website": "https://ooms.com",
+      "listUrl": "https://ooms.com/api/properties/available.json",
+      "parser": "ooms",
+      "pagination": false,
+      "trustStatus": true,
+      "socials": {
+        "facebook": "https://www.facebook.com/oomsmakelaarsrotterdam",
+        "instagram": "https://www.instagram.com/ooms_makelaars/"
+      }
+    },
+    {
+      "key": "klipenvanwijk",
+      "name": "Klip & van Wijk",
+      "website": "https://www.kvwmakelaars.nl",
+      "listUrl": "https://www.kvwmakelaars.nl/aanbod/koopwoningen",
+      "parser": "css",
+      "itemSelector": "a.property",
+      "addressSelector": "figcaption h3",
+      "citySelector": "figcaption h4",
+      "priceSelector": "figcaption .price",
+      "statusSelector": "figure span.label",
+      "socials": {
+        "facebook": "https://www.facebook.com/klipvanwijk/",
+        "instagram": "https://www.instagram.com/klipvanwijkmakelaars/"
+      }
+    },
+    {
+      "key": "tvw",
+      "name": "Toussaint Makelaardij",
+      "website": "https://www.toussaintmakelaardij.nl",
+      "listUrl": "https://www.toussaintmakelaardij.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty",
+      "socials": {
+        "facebook": "https://www.facebook.com/Toussaintmakelaardij",
+        "instagram": "https://www.instagram.com/toussaint.makelaardij/"
+      }
+    },
+    {
+      "key": "lkw",
+      "name": "LKW Makelaardij & Taxaties",
+      "website": "https://www.lkwmakelaardij.nl",
+      "listUrl": "https://www.lkwmakelaardij.nl/aanbod/woningaanbod/koop/",
+      "parser": "css",
+      "itemSelector": "li.aanbodEntry",
+      "linkSelector": "a.aanbodEntryLink",
+      "addressSelector": "h3.street-address",
+      "citySelector": "span.locality",
+      "priceSelector": ".koopprijs .kenmerkValue",
+      "imageSelector": ".hoofdfoto img",
+      "statusSelector": ".objectstatusbanner",
+      "socials": {
+        "facebook": "https://www.facebook.com/profile.php?id=100054281527741",
+        "instagram": "https://www.instagram.com/lkw_makelaardij/"
+      }
+    },
+    {
+      "key": "vanravens",
+      "name": "Van Ravens Makelaardij",
+      "website": "https://www.vanravens.nl",
+      "listUrl": "https://www.vanravens.nl/woningmakelaardij/koopwoningen",
+      "parser": "css",
+      "itemSelector": "a.object.wonen",
+      "addressSelector": "address .street",
+      "citySelector": "address .city",
+      "priceSelector": "span.price",
+      "statusSelector": "figcaption.label",
+      "socials": {
+        "facebook": "https://www.facebook.com/ravensmakelaardij/",
+        "instagram": "https://www.instagram.com/makelaardijvanravens/",
+        "tiktok": "https://www.tiktok.com/@vanravensmakelaardij",
+        "youtube": "https://www.youtube.com/@ravensmakelaar"
+      }
+    },
+    {
+      "key": "voorne",
+      "name": "Voorne Makelaars",
+      "website": "https://www.voornemakelaars.nl",
+      "listUrl": "https://www.voornemakelaars.nl/aanbod/",
+      "parser": "css",
+      "itemSelector": ".mww_aanbodlist .item",
+      "addressSelector": ".aanbod_info .titel",
+      "citySelector": ".aanbod_info p",
+      "priceSelector": ".prijs .price",
+      "statusSelector": ".statuslabel",
+      "socials": {
+        "facebook": "https://www.facebook.com/voornemakelaars/",
+        "instagram": "https://www.instagram.com/voorne_makelaars/"
+      }
+    },
+    {
+      "key": "dezeeuw",
+      "name": "De Zeeuw Makelaardij",
+      "website": "https://www.dezeeuwmakelaardij.nl",
+      "listUrl": "https://www.dezeeuwmakelaardij.nl/aanbod/",
+      "parser": "css",
+      "itemSelector": ".facetwp-template a[href*='/aanbod/']",
+      "addressSelector": "p.font-serif",
+      "priceSelector": "p.font-sans",
+      "statusSelector": ".bg-yellow",
+      "socials": {
+        "facebook": "https://www.facebook.com/dezeeuwmakelaardij",
+        "instagram": "https://www.instagram.com/dezeeuwmakelaardij/",
+        "youtube": "https://www.youtube.com/user/zeeuwmakelaardij/"
+      }
+    },
+    {
+      "key": "wm",
+      "name": "WM Makelaardij & Taxaties",
+      "website": "https://wmmakelaardij.nl",
+      "listUrl": "https://wmmakelaardij.nl/aanbod",
+      "parser": "wm",
+      "pagination": false,
+      "trustStatus": true,
+      "socials": {
+        "facebook": "https://www.facebook.com/WM-Makelaardij-Taxaties-112419672251236/",
+        "instagram": "https://www.instagram.com/wmmakelaardij/"
+      }
+    },
+    {
+      "key": "emmastaete",
+      "name": "Emmastaete Makelaardij",
+      "website": "https://www.emmastaete.nl",
+      "listUrl": "https://www.emmastaete.nl/web/index.php?action=woningaanbod",
+      "parser": "emmastaete",
+      "pagination": false
+    },
+    {
+      "key": "kempers",
+      "name": "Kempers Koophuys",
+      "website": "https://kemperskoophuys.nl",
+      "listUrl": "https://kemperskoophuys.nl/aanbod/",
+      "parser": "css",
+      "itemSelector": "div.object[class*='object-status-']",
+      "linkSelector": ".object-image a",
+      "addressSelector": ".object-address",
+      "citySelector": ".object-place",
+      "priceSelector": ".object-price",
+      "imageSelector": ".object-image img",
+      "pageParam": "_paged",
+      "socials": {
+        "facebook": "https://www.facebook.com/kemperskoppenolmakelaardij/",
+        "youtube": "https://www.youtube.com/user/KempersKoppenol/videos"
+      }
+    },
+    {
+      "key": "betist",
+      "name": "Betist Makelaardij",
+      "website": "https://www.betistmakelaardij.nl",
+      "listUrl": "https://www.betistmakelaardij.nl/aanbod/koopwoningen",
+      "parser": "css",
+      "itemSelector": "a.object",
+      "addressSelector": ".text h2",
+      "citySelector": ".text h3",
+      "priceSelector": "figure figcaption",
+      "imageSelector": "figure img",
+      "statusSelector": "figure span.label",
+      "socials": {
+        "facebook": "https://www.facebook.com/Betist-Makelaardij-586708878007629/"
+      }
+    },
+    {
+      "key": "devreij",
+      "name": "De Vreij Makelaardij",
+      "website": "https://www.devreijmakelaardij.nl",
+      "listUrl": "https://www.devreijmakelaardij.nl/aanbod/koopwoningen",
+      "parser": "css",
+      "itemSelector": "a.object",
+      "addressSelector": ".text h2",
+      "citySelector": ".text h3",
+      "priceSelector": ".text span.prijs",
+      "imageSelector": "figure img",
+      "statusSelector": "figure i.label",
+      "socials": {
+        "facebook": "https://www.facebook.com/DeVreijMakelaardij/",
+        "instagram": "https://www.instagram.com/devreijmakelaardij/",
+        "youtube": "https://www.youtube.com/channel/UCjWjUmoGXwNJ3vHy4_bEYQg"
+      }
+    },
+    {
+      "key": "dubuf",
+      "name": "Du Buf Makelaardij",
+      "website": "https://www.dubufmakelaardij.nl",
+      "listUrl": "https://www.dubufmakelaardij.nl/aanbod/woningaanbod/koop/",
+      "parser": "css",
+      "itemSelector": "li.aanbodEntry",
+      "linkSelector": "a.aanbodEntryLink",
+      "addressSelector": "h3.street-address",
+      "citySelector": "span.locality",
+      "priceSelector": ".koopprijs .kenmerkValue",
+      "imageSelector": ".hoofdfoto img",
+      "statusSelector": ".objectstatusbanner",
+      "socials": {
+        "facebook": "https://www.facebook.com/dubufmakelaardij/",
+        "instagram": "https://www.instagram.com/DuBuf_makelaardij/"
+      }
+    },
+    {
+      "key": "kolpa",
+      "name": "Kolpa Makelaars",
+      "website": "https://kolpa.nl",
+      "listUrl": "https://kolpa.nl/wonen/koop",
+      "parser": "kolpa",
+      "pageParam": "page",
+      "maxPages": 40,
+      "enrich": false,
+      "socials": {
+        "facebook": "https://www.facebook.com/KolpavanderHoek",
+        "instagram": "https://www.instagram.com/kolpavanderhoek/"
+      }
+    },
+    {
+      "key": "synchro",
+      "name": "Synchro Wonen",
+      "website": "https://www.synchrowonen.nl",
+      "listUrl": "https://www.synchrowonen.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty"
+    },
+    {
+      "key": "vbw",
+      "name": "VBW Makelaars",
+      "website": "https://www.vbw.nl",
+      "listUrl": "https://www.vbw.nl/aanbod/woningaanbod",
+      "parser": "topsiteProperty"
+    },
+    {
+      "key": "bakkerbakker",
+      "name": "Bakker & Bakker Makelaars",
+      "website": "https://www.bakker-bakker.nl",
+      "listUrl": "https://www.bakker-bakker.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty"
+    },
+    {
+      "key": "greveling",
+      "name": "Greveling Makelaardij",
+      "website": "https://www.grevelingmakelaardij.nl",
+      "listUrl": "https://www.grevelingmakelaardij.nl/aanbod",
+      "parser": "css",
+      "itemSelector": "div.card",
+      "addressSelector": ".p-2 h5",
+      "citySelector": ".p-2 h6",
+      "priceSelector": ".card-footer",
+      "imageSelector": "img.card-img",
+      "statusSelector": ".card-img-overlay h6"
+    },
+    {
+      "key": "hfmakelaars",
+      "name": "H+F Makelaars",
+      "website": "http://www.hf-makelaars.nl",
+      "listUrl": "http://www.hf-makelaars.nl/aanbod/woningaanbod/",
+      "parser": "css",
+      "itemSelector": "div.aanbodEntry",
+      "linkSelector": "a.aanbodEntryLink",
+      "addressSelector": "h3.street-address",
+      "citySelector": ".locality",
+      "priceSelector": ".saleprice",
+      "imageSelector": ".hoofdfoto img",
+      "statusSelector": ".objectstatusbanner"
+    },
+    {
+      "key": "remax",
+      "name": "RE/MAX Makelaarsgroep",
+      "website": "https://www.remaxmakelaarsgroep.nl",
+      "listUrl": "https://www.remaxmakelaarsgroep.nl/aanbod/koopwoningen",
+      "parser": "topsiteProperty"
+    },
+    {
+      "key": "keymakelaardij",
+      "name": "Key Makelaardij",
+      "website": "https://www.keymakelaardij.nl",
+      "listUrl": "https://www.keymakelaardij.nl/12-468d/aanbod-resultaten/onze-huizen?take=100",
+      "parser": "housenet",
+      "pagination": false
+    }
+  ]
+}
